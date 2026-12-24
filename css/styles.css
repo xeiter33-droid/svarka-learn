@@ -1031,6 +1031,21 @@ body {
   background: #0a0c0e;
 }
 
+/* схемы и таблицы: показываем в полную ширину, чтобы подписи читались */
+.lms-figure img[src*="/images/schemes/"],
+.lms-body .lms-figure img {
+  max-height: none;
+}
+
+.lms-body .lms-figure {
+  max-width: 860px;
+  margin: 0 0 1rem;
+}
+
+.lms-figures:has(> .lms-figure:only-child) {
+  max-width: 860px;
+}
+
 .lms-figure figcaption {
   padding: 0.55rem 0.75rem;
   font-size: 0.8rem;

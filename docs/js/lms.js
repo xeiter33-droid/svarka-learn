@@ -10,6 +10,14 @@
       .replace(/"/g, "&quot;");
   }
 
+  function shuffle(list) {
+    for (let i = list.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [list[i], list[j]] = [list[j], list[i]];
+    }
+    return list;
+  }
+
   function currentUser() {
     return Auth.getSession();
   }
@@ -96,15 +104,10 @@
       ${authBar(user)}
       <div class="page-head">
         <h2>Курсы</h2>
-        <p class="note">Материалы подготовлены по учебным пособиям и ГОСТ. Иллюстрации — из учебных источников (Васильев, 2011 и др.).</p>
+        <p class="note">Материалы подготовлены по учебным пособиям и действующим ГОСТ. Статус стандартов сверен в декабре 2026 года.</p>
       </div>
       <div class="lms-course-grid">${cards}</div>
-      <div class="card" style="margin-top:1.25rem">
-        <h3>Источники</h3>
-        <ul class="source-list">
-          ${(Data.sources || []).map((s) => `<li>${esc(s)}</li>`).join("")}
-        </ul>
-      </div>`;
+      <p class="note" style="margin-top:1.25rem">Пособия и стандарты, на которых построены курсы, — в разделе <a href="#/sources" data-nav>«Источники»</a>.</p>`;
   }
 
   function renderLogin() {
@@ -327,9 +330,10 @@
 
     const qs = quiz.questions
       .map((q, i) => {
-        const opts = q.options
+        /* порядок вариантов каждый раз новый; value хранит исходный номер ответа */
+        const opts = shuffle(q.options.map((o, j) => [o, j]))
           .map(
-            (o, j) => `
+            ([o, j]) => `
             <label class="lms-option">
               <input type="radio" name="q_${esc(q.id)}" value="${j}" required />
               <span>${esc(o)}</span>

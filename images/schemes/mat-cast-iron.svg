@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" role="img" aria-label="Чугуны: форма углерода и маркировка" xmlns:c2pa="http://c2pa.org/manifest"><rect width="1200" height="640" fill="#16181c"/>
+<text x="600.0" y="56" font-size="36" fill="#f59a3c" text-anchor="middle" font-weight="700" >Чугуны: форма углерода и маркировка</text>
+<rect x="20" y="90" width="224" height="520" fill="#22262c" stroke="#5a616b" stroke-width="2" rx="10" />
+<text x="132" y="125" font-size="23" fill="#f59a3c" text-anchor="middle" font-weight="700" >Белый</text>
+<circle cx="132" cy="265" r="90" fill="#d9dce0" stroke="#f4f4f4" stroke-width="2" />
+<path d="M69 225l36 -12M73 234l30 -11" fill="none" stroke="#8a9099" stroke-width="5" stroke-linejoin="round" />
+<path d="M134 210l36 -12M138 219l30 -11" fill="none" stroke="#8a9099" stroke-width="5" stroke-linejoin="round" />
+<path d="M169 255l36 -12M173 264l30 -11" fill="none" stroke="#8a9099" stroke-width="5" stroke-linejoin="round" />
+<path d="M104 265l36 -12M108 274l30 -11" fill="none" stroke="#8a9099" stroke-width="5" stroke-linejoin="round" />
+<path d="M54 285l36 -12M58 294l30 -11" fill="none" stroke="#8a9099" stroke-width="5" stroke-linejoin="round" />
+<path d="M144 305l36 -12M148 314l30 -11" fill="none" stroke="#8a9099" stroke-width="5" stroke-linejoin="round" />
+<path d="M94 320l36 -12M98 329l30 -11" fill="none" stroke="#8a9099" stroke-width="5" stroke-linejoin="round" />
+<text x="132" y="390" font-size="21" fill="#f4f4f4" text-anchor="middle" font-weight="700" >углерод связан в</text>
+<text x="132" y="416.88" font-size="21" fill="#f4f4f4" text-anchor="middle" font-weight="700" >цементите,</text>
+<text x="132" y="443.76" font-size="21" fill="#f4f4f4" text-anchor="middle" font-weight="700" >графита нет</text>
+<text x="132" y="484.64" font-size="20" fill="#c3c8d0" text-anchor="middle" >Марок для</text>
+<text x="132" y="510.24" font-size="20" fill="#c3c8d0" text-anchor="middle" >конструкций нет.</text>
+<text x="132" y="535.84" font-size="20" fill="#c3c8d0" text-anchor="middle" >Очень твёрдый,</text>
+<text x="132" y="561.44" font-size="20" fill="#c3c8d0" text-anchor="middle" >хрупкий</text>
+<rect x="254" y="90" width="224" height="520" fill="#22262c" stroke="#5a616b" stroke-width="2" rx="10" />
+<text x="366" y="125" font-size="23" fill="#f59a3c" text-anchor="middle" font-weight="700" >СЧ — серый</text>
+<circle cx="366" cy="265" r="90" fill="#d9dce0" stroke="#f4f4f4" stroke-width="2" />
+<path d="M301 235Q321 231 341 213" fill="none" stroke="#1a1a1a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M366 200Q386 216 406 222" fill="none" stroke="#1a1a1a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M401 265Q421 261 441 243" fill="none" stroke="#1a1a1a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M336 255Q356 271 376 277" fill="none" stroke="#1a1a1a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M286 275Q306 291 326 297" fill="none" stroke="#1a1a1a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M376 315Q396 311 416 293" fill="none" stroke="#1a1a1a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M326 330Q346 326 366 308" fill="none" stroke="#1a1a1a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="366" y="390" font-size="21" fill="#f4f4f4" text-anchor="middle" font-weight="700" >пластинчатый</text>
+<text x="366" y="416.88" font-size="21" fill="#f4f4f4" text-anchor="middle" font-weight="700" >графит</text>
+<text x="366" y="457.76" font-size="20" fill="#c3c8d0" text-anchor="middle" >СЧ20: σв ≥ 200 МПа.</text>
+<text x="366" y="483.36" font-size="20" fill="#c3c8d0" text-anchor="middle" >ГОСТ 1412-85</text>
+<rect x="488" y="90" width="224" height="520" fill="#22262c" stroke="#5a616b" stroke-width="2" rx="10" />
+<text x="600" y="125" font-size="23" fill="#f59a3c" text-anchor="middle" font-weight="700" >ВЧ</text>
+<circle cx="600" cy="265" r="90" fill="#d9dce0" stroke="#f4f4f4" stroke-width="2" />
+<circle cx="555" cy="225" r="11" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="620" cy="210" r="11" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="655" cy="255" r="11" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="590" cy="265" r="11" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="540" cy="285" r="11" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="630" cy="305" r="11" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="580" cy="320" r="11" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<text x="600" y="390" font-size="21" fill="#f4f4f4" text-anchor="middle" font-weight="700" >высокопрочный:</text>
+<text x="600" y="416.88" font-size="21" fill="#f4f4f4" text-anchor="middle" font-weight="700" >шаровидный</text>
+<text x="600" y="443.76" font-size="21" fill="#f4f4f4" text-anchor="middle" font-weight="700" >графит</text>
+<text x="600" y="484.64" font-size="20" fill="#c3c8d0" text-anchor="middle" >ВЧ50: σв ≥ 500 МПа.</text>
+<text x="600" y="510.24" font-size="20" fill="#c3c8d0" text-anchor="middle" >ГОСТ 7293-85</text>
+<rect x="722" y="90" width="224" height="520" fill="#22262c" stroke="#5a616b" stroke-width="2" rx="10" />
+<text x="834" y="125" font-size="23" fill="#f59a3c" text-anchor="middle" font-weight="700" >КЧ — ковкий</text>
+<circle cx="834" cy="265" r="90" fill="#d9dce0" stroke="#f4f4f4" stroke-width="2" />
+<circle cx="789" cy="225" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="797" cy="230" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="782" cy="231" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="793" cy="217" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="783" cy="219" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="854" cy="210" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="862" cy="215" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="847" cy="216" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="858" cy="202" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="848" cy="204" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="889" cy="255" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="897" cy="260" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="882" cy="261" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="893" cy="247" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="883" cy="249" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="824" cy="265" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="832" cy="270" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="817" cy="271" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="828" cy="257" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="818" cy="259" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="774" cy="285" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="782" cy="290" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="767" cy="291" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="778" cy="277" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="768" cy="279" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="864" cy="305" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="872" cy="310" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="857" cy="311" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="868" cy="297" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="858" cy="299" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="814" cy="320" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="822" cy="325" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="807" cy="326" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="818" cy="312" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<circle cx="808" cy="314" r="7" fill="#1a1a1a" stroke="none" stroke-width="0" />
+<text x="834" y="390" font-size="21" fill="#f4f4f4" text-anchor="middle" font-weight="700" >хлопьевидный</text>
+<text x="834" y="416.88" font-size="21" fill="#f4f4f4" text-anchor="middle" font-weight="700" >графит</text>
+<text x="834" y="457.76" font-size="20" fill="#c3c8d0" text-anchor="middle" >КЧ35-10: σв ≥ 35</text>
+<text x="834" y="483.36" font-size="20" fill="#c3c8d0" text-anchor="middle" >кгс/мм², δ ≥ 10 %.</text>
+<text x="834" y="508.96000000000004" font-size="20" fill="#c3c8d0" text-anchor="middle" >ГОСТ 1215-79</text>
+<rect x="956" y="90" width="224" height="520" fill="#22262c" stroke="#5a616b" stroke-width="2" rx="10" />
+<text x="1068" y="125" font-size="23" fill="#f59a3c" text-anchor="middle" font-weight="700" >ЧВГ</text>
+<circle cx="1068" cy="265" r="90" fill="#d9dce0" stroke="#f4f4f4" stroke-width="2" />
+<path d="M1009 225q7 -12 14 0t14 0" fill="none" stroke="#1a1a1a" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1074 210q7 -12 14 0t14 0" fill="none" stroke="#1a1a1a" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1109 255q7 -12 14 0t14 0" fill="none" stroke="#1a1a1a" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1044 265q7 -12 14 0t14 0" fill="none" stroke="#1a1a1a" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M994 285q7 -12 14 0t14 0" fill="none" stroke="#1a1a1a" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1084 305q7 -12 14 0t14 0" fill="none" stroke="#1a1a1a" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1034 320q7 -12 14 0t14 0" fill="none" stroke="#1a1a1a" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1068" y="390" font-size="21" fill="#f4f4f4" text-anchor="middle" font-weight="700" >вермикулярный</text>
+<text x="1068" y="416.88" font-size="21" fill="#f4f4f4" text-anchor="middle" font-weight="700" >графит</text>
+<text x="1068" y="457.76" font-size="20" fill="#c3c8d0" text-anchor="middle" >ЧВГ40: σв ≥ 400</text>
+<text x="1068" y="483.36" font-size="20" fill="#c3c8d0" text-anchor="middle" >МПа.</text>
+<text x="1068" y="508.96000000000004" font-size="20" fill="#c3c8d0" text-anchor="middle" >ГОСТ 28394-89</text><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1N2MzZTYwZC1iMzZmLTQ4MzctYWZhNS0wODY3NTY1YjkyZjUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaE3y8tuGFV8/DQKGubGL94gAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyODAxYWJkOC1lOWE3LTQzZWItODZkYi1jNGQyMThiOTYyNzRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo+achk0IG+Nhb+1q2nMk23AAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggcIhZAr0GNmhYS+hMd+/3VbBQD0hLhFk3yV90l/9SynWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaE0IgXo4sX1OF3VJIeLufCkAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIDExqY4CSaJN+cVF+anGzyHOWjtqc5LqxAypyI9Jzh4tZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSsSZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjU3YzNlNjBkLWIzNmYtNDgzNy1hZmE1LTA4Njc1NjViOTJmNS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmM5ZmRiYzY5LWM5NTktNDcwYi1iZTIyLWNlMGUyZTFhN2FhMXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBwiFkCvQY2aFhL6Ex37/dVsFAPSEuEWTfJX3SX/1LKdaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggwa8ilmb3DlVEldN7XePu2yqrKE2D4uaBxqOTzveX3UOiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggrfWbOyC9JwXyVdm21g4ktUYEJt6E6prp3Xh8WViB+sF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQBVMJVA6QdsLSYz7o+xZjLa66WheREU239ETv/TK43If6bCdsGlrAqlvkaq8F7iPkPJceOK4EFmfzltIg14ErFc=</c2pa:manifest></metadata></svg>
