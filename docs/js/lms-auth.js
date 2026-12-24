@@ -9,8 +9,7 @@
     login: "admin",
     name: "Администратор",
     role: "admin",
-    // password: AdminSvarka2024!
-    passHash: "8f3c2a1b9e0d7c6a5b4e3d2c1a0f9e8d7c6b5a4938271605f4e3d2c1b0a9",
+    passHash: "a2c64b7d53a",
   };
 
   function simpleHash(str) {
@@ -23,10 +22,6 @@
     return (h >>> 0).toString(16).padStart(8, "0") +
       Array.from(s).reduce((a, c) => a + c.charCodeAt(0), 0).toString(16);
   }
-
-  // Precompute expected admin hash once
-  const ADMIN_PASS = "AdminSvarka2024!";
-  ADMIN.passHash = simpleHash(ADMIN_PASS);
 
   function readJson(key, fallback) {
     try {
