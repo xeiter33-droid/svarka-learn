@@ -254,7 +254,6 @@
 
   window.LMS_AUTH = {
     ADMIN_LOGIN: "admin",
-    ADMIN_PASS,
     simpleHash,
     getUsers,
     getSession,
