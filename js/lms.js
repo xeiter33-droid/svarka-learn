@@ -92,10 +92,11 @@
           <h1>Сварка</h1>
           <p class="hero-lead">
             Лекции и тесты по РДС, аргонодуговой и полуавтоматической сварке,
-            плюс материаловедение с расшифровкой марок.
+            плюс материаловедение с расшифровкой марок и справочник аббревиатур.
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#/course/mma" data-nav>Начать с РДС</a>
+            <a class="btn btn-ghost" href="#/course/abbrev" data-nav>Аббревиатуры</a>
             <a class="btn btn-ghost" href="#/course/materials" data-nav>Марки сталей</a>
             ${!user ? `<a class="btn btn-ghost" href="#/register" data-nav>Регистрация</a>` : ""}
           </div>
